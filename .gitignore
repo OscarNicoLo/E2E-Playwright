@@ -434,3 +434,7 @@ FodyWeavers.xsd
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+*package-lock.json
+*node_modules*
+playwright.config.js
